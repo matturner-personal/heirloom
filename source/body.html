@@ -1,0 +1,23 @@
+<header><button id="find" aria-label="Search">⌕</button><h1>Wren</h1><div class="subs" id="subs"></div>
+</header>
+<main>
+<section id="today" hidden><div class="stage" id="feed"></div></section>
+<section id="grove" hidden><div class="bar" id="gmode"><button class="ch" data-g="limbs">Limbs</button><button class="ch on" data-g="leaves">Leaves</button></div><div class="stage"><svg id="gsvg" aria-label="The family grove"></svg><p class="hint">Two trees, her father’s and her mother’s. Tap any point for that person. A dark ring means a photograph, a gold one a story.</p><div class="zoom" data-z="grove"><button aria-label="Zoom in">+</button><button aria-label="Zoom out">&minus;</button></div></div></section>
+<section id="tree"><div class="bar" id="branches"></div><div class="stage"><svg id="fan" aria-label="Ancestor fan chart"></svg><p class="hint">Tap a person. ★ a story, ◉ a photograph. Pale and dashed is not yet proven.</p><div class="zoom" data-z="fan"><button aria-label="Zoom in">+</button><button aria-label="Zoom out">−</button></div><div class="fkey"><span><i style="background:var(--j)"></i>Mother’s side</span><span><i style="background:var(--c)"></i>Father’s side</span></div></div></section>
+<section id="places" hidden><div class="bar" id="views"></div><div class="stage"><svg id="map" aria-label="Map of family places"></svg><p class="hint">Numbers count births, marriages, deaths and moves.</p><div class="zoom" data-z="map"><button aria-label="Zoom in">+</button><button aria-label="Zoom out">−</button></div></div>
+<div class="time"><output id="yo" for="yr">%NOW%</output><input type="range" id="yr" min="%FIRST%" max="%NOW%" value="%NOW%" aria-label="Show events up to this year"><button id="play">Play</button></div></section>
+<section id="people" hidden><div class="rhead"><span>Index of persons</span><span id="nsoul"></span></div><div class="rule"></div><input id="q" type="search" placeholder="Search a name or place" aria-label="Search people"><div class="onlys"><label class="only"><input type="checkbox" id="st"> ★ Only with stories</label><label class="only"><input type="checkbox" id="pc"> ◉ Only with photographs</label></div><div id="list"></div>
+<h2>Still to find</h2><ul>%FIND%</ul>
+<p>Living people show a birth year only. Children show no dates.</p></section>
+<section id="now" hidden><div class="rhead"><span>The family now</span><span id="nowc"></span></div><div class="rule"></div><h2>The family now</h2><p class="lede">Everyone who comes down from one couple. Tap a face for that person's page.</p><div class="nbar" id="nowb"></div><div id="nowst"><div id="nowpan"><div id="nowz"></div></div><p class="hint">Drag to move, pinch to zoom. A dashed card is someone who married in.</p><div class="zoom" data-z="now"><button aria-label="Zoom in">+</button><button aria-label="Zoom out">−</button></div></div><div class="folio">❧</div></section>
+<section id="photos" hidden><div class="rhead"><span>Photographs</span><span id="pcount"></span></div><div class="rule"></div><div id="pgrid"></div><div class="folio">❧</div></section>
+<section id="dna" hidden>%DNA%</section>
+<section id="curio" hidden>%CURIO%</section>
+<section id="hist" hidden>%HIST%</section>
+<section id="tl" hidden>%TL%</section>
+<div id="lb" hidden><button class="lbx" aria-label="Close">×</button><button class="lbn lbp" aria-label="Previous">‹</button><button class="lbn lbf" aria-label="Next">›</button><figure><span class="mt" id="lbm"></span><figcaption id="lbc"></figcaption></figure></div>
+<button id="ribbon" hidden><span></span></button>
+<div id="srch" hidden><div class="sbox"><input id="sq" type="search" placeholder="A name, a place, a story" aria-label="Search everything"><button id="sx" aria-label="Close search">×</button></div><div id="sres"></div></div>
+<aside id="sheet" hidden aria-live="polite"></aside>
+</main>
+<nav role="tablist"><button role="tab" data-g="today"><i>❧</i><span>Today</span></button><button role="tab" data-g="tree"><i>♣</i><span>Tree</span></button><button role="tab" data-g="places"><i>◈</i><span>Places</span></button><button role="tab" data-g="people"><i>❦</i><span>People</span></button><button role="tab" data-g="stories"><i>✻</i><span>Stories</span></button></nav>
